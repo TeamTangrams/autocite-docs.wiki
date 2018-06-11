@@ -1,5 +1,2 @@
-# AutoCite Documentation
-Welcome to the AutoCite Documentation!
-
-* [Getting Started](https://github.com/TeamTangrams/autocite-docs/wiki/Getting-Started)
-* [Learning the Shortcuts](https://github.com/TeamTangrams/autocite-docs/wiki/Shortcuts)
+## ScholarCite Documentation
+ScholarCite is an easy-to-use citation tool. This documentation allows you to learn more about it, and gather some tips.
