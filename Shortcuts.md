@@ -1,5 +1,5 @@
 # Learning the Shortcuts
-AutoCite comes with shortcuts to make it easier and quicker to use.
+ScholarCite comes with shortcuts to make it easier and quicker to use.
 * Press CTRL-WIN-T to access the GUI (you already knew this)
 * Press CTRL-WIN-C to cite a webpage
 * Press CTRL-WIN-W to write that citation
